@@ -1,4 +1,4 @@
-## Hi there 👋
+I like namespaces and cgroups
 
 <!--
 **strayb1t/strayb1t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
